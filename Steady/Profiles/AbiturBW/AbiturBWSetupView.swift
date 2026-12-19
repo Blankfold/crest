@@ -199,7 +199,7 @@ struct AbiturBWSetupView: View {
                     get: { bll.placement },
                     set: { placement in setBLL { $0.placement = placement } })
                 ) {
-                    Text("Let Steady choose").tag(BesondereLernleistung.Placement.automatic)
+                    Text("Let Crest choose").tag(BesondereLernleistung.Placement.automatic)
                     Text("With the courses (Block I)").tag(BesondereLernleistung.Placement.blockI)
                     Text("Instead of an oral exam (Block II)").tag(BesondereLernleistung.Placement.blockII)
                     Text("Not at all").tag(BesondereLernleistung.Placement.notCounted)

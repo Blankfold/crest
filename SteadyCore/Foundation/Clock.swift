@@ -4,7 +4,7 @@ import Foundation
 /// takes one of these, so countdowns, attribution and the timer are testable with a fake clock
 /// and a fixed time zone.
 ///
-/// Note: this deliberately shadows the standard library's `Clock` inside Steady's modules.
+/// Note: this deliberately shadows the standard library's `Clock` inside Crest's modules.
 public protocol Clock: Sendable {
     var now: Date { get }
     /// The calendar used for all day arithmetic. Its `timeZone` is the clock's time zone.

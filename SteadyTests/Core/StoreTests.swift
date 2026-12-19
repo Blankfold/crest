@@ -93,7 +93,7 @@ import Testing
 
     @Test func launchBackupKeepsTheOriginalBytesBeforeAnyRewrite() async throws {
         try await withTemporaryDirectory { dir in
-            // A valid document in a different (compact) layout than Steady writes.
+            // A valid document in a different (compact) layout than Crest writes.
             let compact = try JSONCoding.makeCompactEncoder().encode(sampleWorkspace())
             try compact.write(to: dataFile(dir))
             let s = store(dir)

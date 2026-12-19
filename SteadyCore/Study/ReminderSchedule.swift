@@ -3,7 +3,7 @@ import Foundation
 /// The evening-before reminders (PLAN D-45): which exams get one and when it fires. The pure
 /// part; the app turns the result into local notifications.
 public enum ReminderSchedule {
-    /// The system keeps at most 64 pending local notifications; Steady plans the next 60.
+    /// The system keeps at most 64 pending local notifications; Crest plans the next 60.
     public static let maxPending = 60
 
     public struct Item: Sendable, Equatable, Identifiable {

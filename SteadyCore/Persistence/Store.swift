@@ -8,7 +8,7 @@ import Foundation
 ///   rotated by `BackupRotation`.
 ///
 /// Safety rules (K-2): a file that can't be read is moved aside, never overwritten; a file
-/// from a newer Steady or with an unknown profile makes the store read-only; nothing replaces
+/// from a newer Crest or with an unknown profile makes the store read-only; nothing replaces
 /// `steady.json` without a backup of it first.
 public actor Store {
     public static let dataFileName = "steady.json"
@@ -150,7 +150,7 @@ public actor Store {
 
     // MARK: Erase
 
-    /// Removes everything Steady stored (§4.3 "Erase all data"): the backups, set-aside files,
+    /// Removes everything Crest stored (§4.3 "Erase all data"): the backups, set-aside files,
     /// the timer and last the data file. Files it didn't write are left alone. No backup is
     /// made; the caller confirms with the user beforehand.
     public func eraseAll() throws {

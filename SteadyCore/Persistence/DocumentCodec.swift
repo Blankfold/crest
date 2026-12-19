@@ -2,9 +2,9 @@ import Foundation
 
 /// Why stored bytes are not a workspace this build can use.
 public enum DocumentProblem: Error, Sendable, Equatable {
-    /// Not JSON, not a Steady document, or it doesn't decode: treated as corrupt.
+    /// Not JSON, not a Crest document, or it doesn't decode: treated as corrupt.
     case unreadable
-    /// Written by a newer Steady. Left untouched.
+    /// Written by a newer Crest. Left untouched.
     case schemaTooNew(found: Int, supported: Int)
     /// A grading profile (or rule set) this build doesn't know. Left untouched.
     case unknownProfile(profileID: String, rulesetVersion: String)

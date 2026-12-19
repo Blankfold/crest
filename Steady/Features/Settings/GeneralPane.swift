@@ -20,7 +20,7 @@ struct GeneralPane: View {
                 confirmsRelaunch = new != LanguageSwitch.current
             }
 
-            Toggle("Open Steady when you log in", isOn: Binding(get: { launchAtLogin }, set: setLaunchAtLogin))
+            Toggle("Open Crest when you log in", isOn: Binding(get: { launchAtLogin }, set: setLaunchAtLogin))
             if let loginNote {
                 HStack {
                     Text(loginNote)
@@ -36,7 +36,7 @@ struct GeneralPane: View {
         .frame(width: 460)
         .fixedSize(horizontal: false, vertical: true)
         .onAppear { refreshLoginState() }
-        .alert("Relaunch Steady to change the language?", isPresented: $confirmsRelaunch) {
+        .alert("Relaunch Crest to change the language?", isPresented: $confirmsRelaunch) {
             Button("Relaunch") { relaunch() }
             Button("Cancel", role: .cancel) { language = LanguageSwitch.current }
         }
@@ -62,7 +62,7 @@ struct GeneralPane: View {
         } catch {
             Logger(subsystem: "app.blankfold.steady", category: "setup")
                 .error("Changing the login item failed: \(error.localizedDescription, privacy: .private)")
-            loginNote = "Steady couldn't change this setting."
+            loginNote = "Crest couldn't change this setting."
         }
         refreshLoginState()
     }
@@ -70,7 +70,7 @@ struct GeneralPane: View {
     private func refreshLoginState() {
         launchAtLogin = LoginItem.isOn
         if LoginItem.needsApproval {
-            loginNote = "To open Steady at login, allow it in System Settings under Login Items."
+            loginNote = "To open Crest at login, allow it in System Settings under Login Items."
         }
     }
 }

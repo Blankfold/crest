@@ -1,6 +1,6 @@
 import Foundation
 
-/// The languages Steady is available in (D-08). The raw value is the language code used in
+/// The languages Crest is available in (D-08). The raw value is the language code used in
 /// the app's `AppleLanguages` default.
 public enum AppLanguage: String, CaseIterable, Sendable, Identifiable {
     case english = "en"

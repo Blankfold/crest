@@ -1,6 +1,6 @@
 import Foundation
 
-/// The one JSON configuration for everything Steady stores or exports (PLAN D-23).
+/// The one JSON configuration for everything Crest stores or exports (PLAN D-23).
 ///
 /// - Dates are ISO-8601 in UTC with milliseconds (`2027-03-28T01:30:00.000Z`). Reading also
 ///   accepts the form without fractional seconds.

@@ -27,7 +27,7 @@ for sym in 'URLSession.shared' 'import Network' 'WKWebView()' 'let u = "http://e
   fresh; echo "$sym" > "$tmp/r/Steady/B.swift"
   expect "audit catches: $sym" fail "$DIR/privacy-audit.sh" --root "$tmp/r"
 done
-fresh; echo 'let u = "https://github.com/blankfold/steady/releases/latest"' > "$tmp/r/Steady/B.swift"
+fresh; echo 'let u = "https://github.com/blankfold/crest/releases/latest"' > "$tmp/r/Steady/B.swift"
 expect "audit allows releases URL" pass "$DIR/privacy-audit.sh" --root "$tmp/r"
 fresh; printf '<key>com.apple.security.network.client</key><true/>' > "$tmp/r/Steady/Resources/S.entitlements"
 expect "audit catches network entitlement" fail "$DIR/privacy-audit.sh" --root "$tmp/r"

@@ -1,7 +1,7 @@
 import SteadyCore
 import SwiftUI
 
-/// Steady's colour tokens for SwiftUI. Each one resolves from `Palette` in Core (where the
+/// Crest's colour tokens for SwiftUI. Each one resolves from `Palette` in Core (where the
 /// contrast rules are tested) for the view's colour scheme and contrast, so light, dark and
 /// Increase Contrast each get their own values (D-40, D-41).
 enum SteadyColor {
@@ -37,7 +37,7 @@ struct PaletteColor: ShapeStyle {
 }
 
 extension Appearance {
-    /// The Steady appearance for SwiftUI's colour scheme and contrast (Increase Contrast
+    /// The Crest appearance for SwiftUI's colour scheme and contrast (Increase Contrast
     /// shows up as `.increased`).
     init(colorScheme: ColorScheme, contrast: ColorSchemeContrast) {
         let increased = contrast == .increased

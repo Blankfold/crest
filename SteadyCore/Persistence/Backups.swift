@@ -3,7 +3,7 @@ import Foundation
 /// One backup file in `Backups/` (PLAN D-23).
 public struct BackupFile: Sendable, Hashable {
     public enum Reason: String, Sendable, Hashable, CaseIterable {
-        /// The data file as it was when Steady started.
+        /// The data file as it was when Crest started.
         case launch
         /// The data file just before an import replaced it.
         case beforeImport = "before-import"

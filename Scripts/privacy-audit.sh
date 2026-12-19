@@ -12,7 +12,7 @@ while [ $# -gt 0 ]; do
   esac
 done
 
-ALLOWED_URL='https://github.com/blankfold/steady/releases/latest'
+ALLOWED_URL='https://github.com/blankfold/crest/releases/latest'
 SYMBOLS='URLSession|URLRequest|import Network|NWConnection|NWPathMonitor|WKWebView|SFSafari|CFNetwork|CFStream|getaddrinfo|CFSocket|NSStream|NSURLConnection|import WebKit'
 fail=0
 report() { echo "FAIL: $1"; fail=1; }

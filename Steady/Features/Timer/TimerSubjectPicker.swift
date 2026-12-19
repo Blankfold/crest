@@ -62,8 +62,8 @@ struct TimerSubjectPicker: View {
     let model: AppModel
     let workspace: Workspace
     @Binding var chosen: SubjectID?
-    /// Opens on the first click even while Steady isn't the active app. The popover shows
-    /// without activating Steady when a window is open, and a SwiftUI menu picker would then
+    /// Opens on the first click even while Crest isn't the active app. The popover shows
+    /// without activating Crest when a window is open, and a SwiftUI menu picker would then
     /// take one click to activate and another to open.
     var opensOnFirstClick = false
 
@@ -105,8 +105,8 @@ struct TimerSubjectPicker: View {
     }
 }
 
-/// Whether Steady has finished becoming the active app. `NSApp.isActive` turns true while
-/// the popover opens, before macOS has activated Steady, so it can't tell.
+/// Whether Crest has finished becoming the active app. `NSApp.isActive` turns true while
+/// the popover opens, before macOS has activated Crest, so it can't tell.
 @MainActor
 enum AppActivation {
     private(set) static var isActive = false

@@ -14,10 +14,10 @@ struct MenuBarPopover: View {
     var body: some View {
         VStack(alignment: .leading, spacing: Spacing.m) {
             if model.dataState == .notSetUp {
-                Text("Steady")
+                Text("Crest")
                     .font(SteadyFont.sectionTitle)
                     .foregroundStyle(SteadyColor.textPrimary)
-                Button("Set Up Steady…") {
+                Button("Set Up Crest…") {
                     close()
                     setUp()
                 }
@@ -25,10 +25,10 @@ struct MenuBarPopover: View {
                 TimerBlock(model: model, workspace: workspace)
                 ExamsBlock(model: model, workspace: workspace)
             } else {
-                Text("Steady")
+                Text("Crest")
                     .font(SteadyFont.sectionTitle)
                     .foregroundStyle(SteadyColor.textPrimary)
-                Text("Steady can't use its data right now. Open Steady to see why.")
+                Text("Crest can't use its data right now. Open Crest to see why.")
                     .font(SteadyFont.label)
                     .foregroundStyle(SteadyColor.textSecondary)
                     .fixedSize(horizontal: false, vertical: true)
@@ -44,7 +44,7 @@ struct MenuBarPopover: View {
 
     private var footer: some View {
         VStack(alignment: .leading, spacing: Spacing.s) {
-            Button("Open Steady") {
+            Button("Open Crest") {
                 close()
                 openWindow(id: SceneID.main)
                 NSApp.activate()
@@ -55,7 +55,7 @@ struct MenuBarPopover: View {
                 openSettings()
             }
             .keyboardShortcut(",")
-            Button("Quit Steady") {
+            Button("Quit Crest") {
                 NSApp.terminate(nil)
             }
             .keyboardShortcut("q")
@@ -129,7 +129,7 @@ private struct TimerBlock: View {
                     .font(SteadyFont.caption)
                     .foregroundStyle(SteadyColor.textSecondary)
             } else if subjects.isEmpty {
-                Text("Add your subjects in Steady first.")
+                Text("Add your subjects in Crest first.")
                     .font(SteadyFont.caption)
                     .foregroundStyle(SteadyColor.textSecondary)
             }
@@ -177,7 +177,7 @@ private struct ExamsBlock: View {
                     section("Needs a grade") {
                         ForEach(needing.prefix(Self.limit)) { gradeRow($0) }
                         if needing.count > Self.limit {
-                            Text("\(needing.count - Self.limit) more in Steady")
+                            Text("\(needing.count - Self.limit) more in Crest")
                                 .font(SteadyFont.caption)
                                 .foregroundStyle(SteadyColor.textSecondary)
                         }

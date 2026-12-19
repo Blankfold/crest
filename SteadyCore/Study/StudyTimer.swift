@@ -19,7 +19,7 @@ public enum TimerRules {
 
 /// A question the timer needs answered before it can go on (PLAN §7.2).
 public enum TimerQuestion: Error, Sendable, Hashable {
-    /// The timer ran without a heartbeat since `since` (the Mac slept, or Steady was quit or
+    /// The timer ran without a heartbeat since `since` (the Mac slept, or Crest was quit or
     /// crashed). Answers: keep the time (`keepGap`), or end the session at `since`.
     case gap(since: Date)
     /// The session is longer than `TimerRules.longSessionThreshold`. Answers: keep it, or

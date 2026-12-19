@@ -296,7 +296,7 @@ extension AbiturBWRules {
     /// (belegpflichtig), counted or not (LF28 p.20). Default: checked.
     public static let zeroFailsWhenCompulsory = true
 
-    /// **V-16** (PLAN §6.4): which courses count as compulsory (belegpflichtig) for V-06; Steady
+    /// **V-16** (PLAN §6.4): which courses count as compulsory (belegpflichtig) for V-06; Crest
     /// doesn't know the exact Belegpflicht. Default (owner, 2026-12-16): every course of a
     /// Pflichtbereich subject (catalog tag `pflicht`), at any level. Errs towards a warning.
     public static func isCompulsoryForZeroCheck(_ subject: AbiturBWPlan.Subject) -> Bool {

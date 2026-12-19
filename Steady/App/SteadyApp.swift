@@ -12,10 +12,10 @@ struct SteadyApp: App {
 
     var body: some Scene {
         // Never in the menu bar. SwiftUI opens the first scene's window at launch unless that
-        // scene is a menu bar one, and Steady starts without a window (D-25).
-        MenuBarExtra("Steady", isInserted: .constant(false)) {}
+        // scene is a menu bar one, and Crest starts without a window (D-25).
+        MenuBarExtra("Crest", isInserted: .constant(false)) {}
 
-        Window("Steady", id: SceneID.main) {
+        Window("Crest", id: SceneID.main) {
             MainWindowView(model: appDelegate.model, setUp: appDelegate.showOnboarding)
                 .modifier(DockIconWhileOpen())
         }

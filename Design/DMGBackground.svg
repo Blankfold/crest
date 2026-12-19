@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
-  <title>Steady DMG window background</title>
+  <title>Crest DMG window background</title>
   <!--
     Finder window content is 640x420 pt. Scripts/release.sh places the icons
     (128 pt) centred on APP_X,ICON_Y and APPS_X,ICON_Y; keep these in step:
-      Steady.app      -> 180, 214
+      Crest.app      -> 180, 214
       Applications  -> 460, 214
     Finder draws the icon labels itself, black in light mode and white in dark
     mode, so each label sits on a mid-tone plate that reads with either.
@@ -41,8 +41,8 @@
   </g>
 
   <!-- Header -->
-  <text x="320" y="62" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="2.4" fill="#FF9A2D">STEADY · FOR MAC</text>
-  <text x="320" y="96" text-anchor="middle" font-family="System Font, Helvetica Neue, sans-serif" font-size="26" font-weight="600" letter-spacing="-0.4" fill="#F2F2F0">Drag Steady to Applications</text>
+  <text x="320" y="62" text-anchor="middle" font-family="Menlo, monospace" font-size="10.5" font-weight="500" letter-spacing="2.4" fill="#FF9A2D">CREST · FOR MAC</text>
+  <text x="320" y="96" text-anchor="middle" font-family="System Font, Helvetica Neue, sans-serif" font-size="26" font-weight="600" letter-spacing="-0.4" fill="#F2F2F0">Drag Crest to Applications</text>
 
   <!-- Connector: dots gather toward the folder, the last one lands in the accent. -->
   <g fill="#F2F2F0">

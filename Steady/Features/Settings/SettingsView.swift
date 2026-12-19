@@ -28,8 +28,8 @@ struct SettingsView: View {
 private let paneWidth: CGFloat = 460
 
 private struct AboutPane: View {
-    /// The only web address in Steady (CLAUDE.md): opened in the browser, never fetched.
-    private static let releasesPage = URL(string: "https://github.com/blankfold/steady/releases/latest")!
+    /// The only web address in Crest (CLAUDE.md): opened in the browser, never fetched.
+    private static let releasesPage = URL(string: "https://github.com/blankfold/crest/releases/latest")!
 
     private var version: String {
         let info = Bundle.main.infoDictionary
@@ -40,7 +40,7 @@ private struct AboutPane: View {
 
     var body: some View {
         VStack(spacing: Spacing.m) {
-            Text("Steady")
+            Text("Crest")
                 .font(SteadyFont.pageTitle)
                 .foregroundStyle(SteadyColor.textPrimary)
             Text(verbatim: version)
@@ -51,7 +51,7 @@ private struct AboutPane: View {
             Button("Check for Updates…") {
                 NSWorkspace.shared.open(Self.releasesPage)
             }
-            Text("Opens the releases page in your browser. Steady itself never goes online.")
+            Text("Opens the releases page in your browser. Crest itself never goes online.")
                 .font(SteadyFont.caption)
                 .foregroundStyle(SteadyColor.textSecondary)
                 .multilineTextAlignment(.center)

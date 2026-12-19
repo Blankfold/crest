@@ -1,4 +1,4 @@
-name: Steady
+name: Crest
 options:
   bundleIdPrefix: app.blankfold
   deploymentTarget:
@@ -35,7 +35,9 @@ targets:
         SKIP_INSTALL: YES
         SWIFT_INSTALL_OBJC_HEADER: NO
 
-  Steady:
+  # Product name. Folders, modules and the bundle ID keep the old internal name, so
+  # existing data is found.
+  Crest:
     type: application
     platform: macOS
     sources:
@@ -46,7 +48,7 @@ targets:
     info:
       path: Steady/Resources/Info.plist
       properties:
-        CFBundleDisplayName: Steady
+        CFBundleDisplayName: Crest
         CFBundleShortVersionString: "$(MARKETING_VERSION)"
         CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
         LSUIElement: true
@@ -62,12 +64,12 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.blankfold.steady
-        PRODUCT_NAME: Steady
+        PRODUCT_NAME: Crest
         ENABLE_HARDENED_RUNTIME: YES
         ENABLE_APP_SANDBOX: YES
         GENERATE_INFOPLIST_FILE: NO
         COMBINE_HIDPI_IMAGES: YES
-        # System controls take Steady's orange when the user's accent is "Multicolor" (D-41).
+        # System controls take Crest's orange when the user's accent is "Multicolor" (D-41).
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
 
@@ -85,10 +87,10 @@ targets:
         GENERATE_INFOPLIST_FILE: YES
 
 schemes:
-  Steady:
+  Crest:
     build:
       targets:
-        Steady: all
+        Crest: all
         SteadyTests: [test]
     run:
       config: Debug

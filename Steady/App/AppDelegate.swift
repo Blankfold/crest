@@ -44,7 +44,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private func confirmQuitWithoutSaving() -> Bool {
         let alert = NSAlert()
         alert.alertStyle = .warning
-        alert.messageText = String(localized: "Steady couldn't save your latest changes.")
+        alert.messageText = String(localized: "Crest couldn't save your latest changes.")
         alert.informativeText = String(localized: "If you quit now, they will be lost.")
         alert.addButton(withTitle: String(localized: "Don't Quit"))
         alert.addButton(withTitle: String(localized: "Quit Anyway"))

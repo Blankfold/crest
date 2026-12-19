@@ -8,7 +8,7 @@ enum LanguageSwitch {
     /// The language this launch is running in.
     static var current: AppLanguage { AppLanguage(preferred: Bundle.main.preferredLocalizations) }
 
-    /// A catalog name in the running language and in every language Steady has, so names
+    /// A catalog name in the running language and in every language Crest has, so names
     /// saved in another one can be recognised.
     static func catalogName(_ resource: LocalizedStringResource) -> CatalogName {
         let all = AppLanguage.allCases.compactMap { language -> String? in

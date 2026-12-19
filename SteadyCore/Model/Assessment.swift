@@ -19,7 +19,7 @@ public struct Assessment: Codable, Sendable, Hashable, Identifiable {
     public var grade: GradeValue?
     /// Whether the timer may auto-assign to it (default comes from the kind).
     public var isStudyTarget: Bool
-    /// "I studied for this outside Steady."
+    /// "I studied for this outside Crest."
     public var excludedFromInsights: Bool
     public var isCancelled: Bool
 

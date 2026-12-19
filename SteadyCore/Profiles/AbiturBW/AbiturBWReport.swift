@@ -368,7 +368,7 @@ private enum Strings {
     // How this is calculated (§7.3).
     static let methodSelection = ReportNote(.localized(LocalizedStringResource(
         "abiturbw.method.selection",
-        defaultValue: "Block I counts \(Rules.countedCourseCount) courses: every advanced course, the compulsory courses and the courses of the oral exam subjects, then the best of the rest. Steady picks the courses and the \(Rules.doubledLeistungsfachCount) advanced courses that count twice so that the result is as good as the rules allow. You make this choice yourself after the last half-year; Steady's is a suggestion.")),
+        defaultValue: "Block I counts \(Rules.countedCourseCount) courses: every advanced course, the compulsory courses and the courses of the oral exam subjects, then the best of the rest. Crest picks the courses and the \(Rules.doubledLeistungsfachCount) advanced courses that count twice so that the result is as good as the rules allow. You make this choice yourself after the last half-year; Crest's is a suggestion.")),
         ruleRefs: ["R-06", "R-09", "R-22"])
     static let methodBlockI = ReportNote(.localized(LocalizedStringResource(
         "abiturbw.method.blockI",

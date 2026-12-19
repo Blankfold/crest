@@ -15,7 +15,7 @@ die() { echo "release: $*" >&2; exit 1; }
 OUT=build/release
 DERIVED=$OUT/DerivedData
 STAGE=$OUT/dmg
-VOL=Steady
+VOL=Crest
 [ -d "/Volumes/$VOL" ] && die "/Volumes/$VOL is already mounted; eject it first."
 rm -rf "${OUT:?}"
 mkdir -p "$STAGE"
@@ -28,15 +28,15 @@ xcodegen generate --quiet
 #   (get-task-allow) out of the shipped app.
 # - Stripping removes debug symbols, which carry local paths (and so the builder's
 #   user name). The check after signing fails the release if any are left.
-xcodebuild -project Steady.xcodeproj -scheme Steady -configuration Release \
+xcodebuild -project Crest.xcodeproj -scheme Crest -configuration Release \
   -destination 'generic/platform=macOS' -derivedDataPath "$DERIVED" -quiet \
   ARCHS="arm64 x86_64" ONLY_ACTIVE_ARCH=NO \
   CODE_SIGN_IDENTITY=- CODE_SIGN_INJECT_BASE_ENTITLEMENTS=NO \
   DEPLOYMENT_POSTPROCESSING=YES STRIP_INSTALLED_PRODUCT=YES \
   clean build
 
-APP=$STAGE/Steady.app
-ditto "$DERIVED/Build/Products/Release/Steady.app" "$APP"
+APP=$STAGE/Crest.app
+ditto "$DERIVED/Build/Products/Release/Crest.app" "$APP"
 
 # Final ad-hoc signature with Hardened Runtime.
 codesign --force --sign - --options runtime \
@@ -52,10 +52,10 @@ WANTED="com.apple.security.app-sandbox com.apple.security.files.user-selected.re
 [ "$ENTITLED" = "$WANTED" ] || die "unexpected entitlements: $ENTITLED"
 
 if LC_ALL=C grep -rqaF -e "$HOME" -e "$PWD" "$APP"; then
-  die "local paths found inside Steady.app, not packaging."
+  die "local paths found inside Crest.app, not packaging."
 fi
 
-ARCHS_BUILT=$(lipo -archs "$APP/Contents/MacOS/Steady")
+ARCHS_BUILT=$(lipo -archs "$APP/Contents/MacOS/Crest")
 for arch in arm64 x86_64; do
   [[ " $ARCHS_BUILT " == *" $arch "* ]] || die "missing $arch slice (got: $ARCHS_BUILT)"
 done
@@ -63,7 +63,7 @@ done
 Scripts/privacy-audit.sh --binary "$APP"
 
 VERSION=$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$APP/Contents/Info.plist")
-DMG=Steady-$VERSION.dmg
+DMG=Crest-$VERSION.dmg
 ln -s /Applications "$STAGE/Applications"
 mkdir "$STAGE/.background"
 cp Design/DMGBackground.tiff "$STAGE/.background/background.tiff"
@@ -90,7 +90,7 @@ tell application "Finder"
     set icon size of opts to 128
     set text size of opts to 13
     set background picture of opts to file ".background:background.tiff"
-    set position of item "Steady.app" of container window to {180, 214}
+    set position of item "Crest.app" of container window to {180, 214}
     set position of item "Applications" of container window to {460, 214}
     update without registering applications
     delay 1

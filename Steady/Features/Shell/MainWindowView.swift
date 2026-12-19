@@ -225,17 +225,17 @@ private struct SectionPage: View {
 
     @ViewBuilder private var notices: some View {
         if model.saveFailed {
-            NoticeBar(message: "Steady couldn't save your latest changes. It tries again with your next change.")
+            NoticeBar(message: "Crest couldn't save your latest changes. It tries again with your next change.")
         }
     }
 
     private var notSetUp: some View {
         EmptyStateView(
-            title: "Steady isn't set up yet.",
+            title: "Crest isn't set up yet.",
             message: "Choose your courses, and your exams and grades have a place to go.",
             systemImage: "graduationcap"
         ) {
-            Button("Set Up Steady…", action: setUp)
+            Button("Set Up Crest…", action: setUp)
                 .buttonStyle(.steadyPrimary)
         }
     }

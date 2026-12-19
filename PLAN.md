@@ -1,4 +1,4 @@
-# Steady — Plan
+# Crest — Plan
 
 Status: planning done, no code yet. Written 2026-12-15 from an interview with the owner.
 Label: Blankfold (small, polished, local-first apps). Sibling apps: Hush (macOS menu bar), Prune (iOS).
@@ -12,12 +12,12 @@ How to read this file:
 
 ## 1. Product summary
 
-**Steady** is a calm macOS menu bar app plus a main window for students. **Exams are the product; study time is the tool.**
+**Crest** is a calm macOS menu bar app plus a main window for students. **Exams are the product; study time is the tool.**
 
 - You enter your exams (Klausuren, tests, GFS, Abitur exams) per subject, with a date. The menu bar counts down to the next one: `Physik · 4d`.
 - You start a study timer from the menu bar. It assigns itself to the subject of the next upcoming exam; you can change that.
 - Each exam collects the study time before it. After the exam you enter the grade.
-- Over time, Steady shows honestly whether more study time went along with better grades **for you**. No "AI insights", no scores, no streaks.
+- Over time, Crest shows honestly whether more study time went along with better grades **for you**. No "AI insights", no scores, no streaks.
 - Grades and averages come from a **grading profile**. The core knows nothing about any grading system. v1 ships one deep profile: **Abitur Baden-Württemberg (allgemein bildendes Gymnasium, Abitur 2028 rules)**, with half-year grades, the 40-course Block I selection, Block II and a projected Abitur grade.
 - 100% local. No network, no accounts, no analytics.
 
@@ -53,7 +53,7 @@ Positioning line (draft): *"Know what's next. Study steadily. See what it did."*
 - Gamification: streaks, badges, confetti, daily goals, guilt notifications.
 - Pomodoro, break reminders, idle detection, app/website blocking.
 - To-do lists, topic checklists, flashcards, notes.
-- Course-choice validation (hours per week, Belegpflicht). The school does that; Steady only checks what the calculation needs (R-10).
+- Course-choice validation (hours per week, Belegpflicht). The school does that; Crest only checks what the calculation needs (R-10).
 - Latinum/Graecum/Hebraicum, Fachhochschulreife, repeat-year rules, printing or exporting a Zeugnis.
 - iPhone/iPad companion.
 - "AI" anything.
@@ -65,11 +65,11 @@ Positioning line (draft): *"Know what's next. Study steadily. See what it did."*
 ### Product
 | ID | Decision | Status |
 |---|---|---|
-| D-01 | Name **Steady**. Bundle ID `app.blankfold.steady`. Targets `SteadyCore`, `Steady`, `SteadyTests`. Repo `~/Developer/blankfold/steady`. Conflict check (App Store search, 2026-12-15): no Mac app named Steady found. Trademark check (DPMA/EUIPO) before launch is still open. | Decided |
+| D-01 | Name **Crest**, final (owner, 2026-12-19, renamed from Steady before any release); slug `crest`, repo `Blankfold/crest`, app `Crest.app`, project and scheme `Crest`. Kept from the old name, so existing data is found and formats don't change: bundle ID `app.blankfold.steady`, `Application Support/Steady`, `steady.json` and backup names, `.steady.json` exports, reminder identifiers. Also kept (internal): folders `Steady/`, targets `SteadyCore` and `SteadyTests`, type names, local checkout `~/Developer/blankfold/crest` (`steady` next to it is a link to it). Conflict check and trademark check (DPMA/EUIPO) for "Crest" are still open. | Decided |
 | D-02 | Exams are the primary object; study sessions exist to serve them. | Decided |
 | D-03 | Track all graded work (Klausur, Test, GFS, Abitur exams). The official half-year grade is entered when the Zeugnis arrives; before that the app shows an **estimate**: weighted mean of that course's graded assessments in that half-year. Default weights Klausur 1, Test 0.5, GFS 1, Other 1; editable per assessment. Shown with one decimal and "≈". | Decided |
 | D-04 | Projection for unknown future values: each missing course grade = that subject's current average (official grades first, else estimates); overridable per course. Abitur exam defaults: written = average of that Leistungsfach's known courses; oral = average of that subject's known courses. Everything projected is visibly marked. Confirmed reading (owner, 2026-12-16): precedence official > estimate > override > subject average (an override never replaces a running estimate); the average is the mean over the subject's known courses, each its official grade if entered, else its estimate; a subject with no known course has no basis ("no basis yet", never 0) and is not filled from other subjects; projected values enter the Abitur calculation as whole points, rounded half up. | Decided |
-| D-05 | Block I selection is automatic: Steady picks the best legal 40 courses and the two Leistungsfächer to double, and explains why each course is counted. Manual pin/exclude is v1.1. | Decided |
+| D-05 | Block I selection is automatic: Crest picks the best legal 40 courses and the two Leistungsfächer to double, and explains why each course is counted. Manual pin/exclude is v1.1. | Decided |
 | D-06 | Timer: stopwatch with pause; manual add/edit of sessions; one timer at a time; the running time replaces the countdown in the menu bar. No Pomodoro, no idle detection. | Decided |
 | D-07 | Insights: scatter of study hours vs. result; nothing but "not enough data yet" below 8 eligible exams; above that one plain sentence based on Spearman rank correlation, never a number that looks more precise than it is (§8). | Decided |
 | D-08 | Languages: English (development language) and German. Chosen on the first onboarding screen, changeable in Settings (needs relaunch, see R-UI-1). Other profiles will bring other regions later. | Decided |
@@ -108,7 +108,7 @@ Positioning line (draft): *"Know what's next. Study steadily. See what it did."*
 ### 4.1 Targets and folders
 
 ```
-steady/
+crest/
   project.yml
   PLAN.md, CLAUDE.md, README.md
   SteadyCore/                  # static lib, no UI
@@ -343,7 +343,7 @@ Abitur exam parts are ordinary assessments with kinds `abi.written`, `abi.kommun
   4. **either** 4 courses in each of two foreign languages **or** 4 in each of two natural sciences, or one natural science plus Informatik or NwT (LF28 p.13 footnote) — see V-10, V-15;
   5. the rest freely chosen.
 - **R-07** Bildende Kunst/Musik: any two courses of the one subject taken. AGVO18 §17(1) 2e says only "zwei Kurse in einem der Fächer". The optimizer picks the best two.
-- **R-08** Geographie/Gemeinschaftskunde: normally GK in Hj 1 and 4 and Geo in Hj 2 and 3 (AGVO18 §10(4)), unless the school deviates. With Leistungsfach Wirtschaft only the first GK course and one Geo course are compulsory (LF28 p.7, p.16). If Geo or GK is itself a Leistungsfach, the other subject's compulsory courses are counted (see V-09). Steady takes the actual half-years from the user's enrollments.
+- **R-08** Geographie/Gemeinschaftskunde: normally GK in Hj 1 and 4 and Geo in Hj 2 and 3 (AGVO18 §10(4)), unless the school deviates. With Leistungsfach Wirtschaft only the first GK course and one Geo course are compulsory (LF28 p.7, p.16). If Geo or GK is itself a Leistungsfach, the other subject's compulsory courses are counted (see V-09). Crest takes the actual half-years from the user's enrollments.
 - **R-09** Two of the three Leistungsfächer are **doubled** (LF28 p.12). So the sum runs over S = 48 weighted course results.
 - **R-10** E_I = **(P / S) × 40**, rounded to whole points "in üblicher Weise" (AGVO18 Anlage 1; LF28 p.12 gives P × 40 / 48). P = sum of points of counted courses, doubled courses twice. Code: `E_I = roundHalfUp(40·P, S)` with integers. → V-01.
 - **R-11** Besondere Lernleistung (BLL) in Block I: counts as **two courses**, its Gesamtnote in double weighting (max 30 points) (LF28 p.13, AGVO18 §17(1)). Seminarkurs Gesamtnote = ½ the two half-year courses + ¼ Kolloquium + ¼ Dokumentation (LF28 p.16, AGVO18 §15(3)). → V-11.
@@ -367,7 +367,7 @@ Abitur exam parts are ordinary assessments with kinds `abi.written`, `abi.kommun
 
 **Total**
 - **R-21** Gesamtpunktzahl = E_I + E_II (300–900). Durchschnittsnote from the official table (LF28 p.13, AGVO18 Anlage 3): 900–823 → 1,0; then steps of 18 points per 0.1 (822–805 → 1,1 … 318–301 → 3,9); 300 → 4,0. The table is the source of truth (stored as data). Cross-check test: for 300 ≤ E ≤ 822, grade = ⌊(17/3 − E/180) × 10⌋ / 10.
-- **R-22** Deadlines (LF28 p.15), informational: the two doubled Leistungsfächer, the extra counted courses and BLL placement are decided by the student one school day after the Hj-4 Zeugnis. Steady's optimizer makes the best such choice for the projection and shows it as a suggestion.
+- **R-22** Deadlines (LF28 p.15), informational: the two doubled Leistungsfächer, the extra counted courses and BLL placement are decided by the student one school day after the Hj-4 Zeugnis. Crest's optimizer makes the best such choice for the projection and shows it as a suggestion.
 
 ### 6.4 [Verify] list (with the defaults the code uses)
 
@@ -388,7 +388,7 @@ Abitur exam parts are ordinary assessments with kinds `abi.written`, `abi.kommun
 | V-13 | Subject catalog and tags (not in §6): which subjects exist, each subject's Aufgabenfeld and Pflicht-/Wahlbereich, and how a late-starting language differs from one begun by Kl. 8. Used by R-06, R-13. | Owner-confirmed table (2026-12-16) in `AbiturBWRules.subjectCatalog`: **af1** Deutsch, Englisch, Französisch, Latein, Griechisch, Spanisch, Italienisch, Russisch (`fremdsprache`), Bildende Kunst, Musik (Pflicht); VK Sprache, LuT, late-starting Spanisch/Italienisch/Russisch as separate entries with `fremdsprache-spaet` instead of `fremdsprache` (Wahl). **af2** Geschichte, Geographie, Gemeinschaftskunde, Wirtschaft, Religion ev./kath., Ethik (Pflicht); Philosophie, Psychologie (Wahl). **af3** Mathematik, Physik, Chemie, Biologie (`naturwissenschaft`), NwT, Informatik (Pflicht); VK Mathematik, DG, Astronomie, Geologie (Wahl). **none** Sport (Pflicht), Seminarkurs (Wahl). |
 | V-14 | A BLL counted in Block I with a Gesamtnote below 5 (or 0): does it count toward R-12's "max 8 below 5" and the 0-point check, and as how many courses? Not in §6. | Counts as **two** courses (R-11 "counts as two courses"): a BLL below 5 adds 2 to the count, a 0-point BLL fails the 0-point check. Owner default, 2026-12-16. |
 | V-15 | R-06.4 "two foreign languages": may one of them be a late-starting language (`fremdsprache-spaet`)? Not in §6. | **No**, only languages begun by Kl. 8 at the latest (conservative: never builds a set that might be illegal). Owner default, 2026-12-16. |
-| V-16 | V-06's "compulsory (belegpflichtige) courses": Steady doesn't know the exact Belegpflicht. | Every course of a Pflichtbereich subject (catalog tag `pflicht`), at any level, counted or not. Errs toward failing. Owner default, 2026-12-16. |
+| V-16 | V-06's "compulsory (belegpflichtige) courses": Crest doesn't know the exact Belegpflicht. | Every course of a Pflichtbereich subject (catalog tag `pflicht`), at any level, counted or not. Errs toward failing. Owner default, 2026-12-16. |
 | V-17 | An **oral** exam subject with an additional oral exam (Zusatzprüfung): R-14 gives no formula. | Mean of both, not rounded, then ×4 rounded half up: 4 × (m + z) / 2. Matches R-19's "0 → Zusatzprüfung with ≥ 2". For Sport/LuT the combined oral result (R-17) is averaged with z. Owner default, 2026-12-16. |
 
 Each V-item is a single named constant or function in `Profiles/AbiturBW/Rules.swift` with a doc comment pointing here, so a correction is one change plus its test.
@@ -429,7 +429,7 @@ Everything is changeable later in Settings.
   - Timer block: big start/stop, pause, the auto-picked subject with a menu to change it, today's study total.
   - Next three exams with countdown and study time collected so far.
   - "Enter grade" rows for past exams without a grade (inline points picker).
-  - Footer: Open Steady, Settings…, Quit.
+  - Footer: Open Crest, Settings…, Quit.
 - **Timer edge cases:** after sleep or quit with a gap > 30 minutes (last heartbeat), on the next interaction: "Were you studying while your Mac was asleep?" → Keep / End at <time>. A session over 6 hours asks the same when stopped. Sessions shorter than 1 minute are not saved (a short note says so). The running timer survives quit and crash (`timer.json`).
 
 ### 7.3 Main window (`NavigationSplitView`)
@@ -483,7 +483,7 @@ Verification:
 
 **Now (no Apple Developer account), same as Hush:**
 - `Scripts/release.sh`: clean universal Release build, ad-hoc signature with Hardened Runtime and the sandbox entitlements, stripped, check for local paths, styled DMG, `.sha256`.
-- GitHub Releases on the `Blankfold/steady` repo, linked from blankfold.app (`website/apps.config.ts` entry, a separate task in the website repo).
+- GitHub Releases on the `Blankfold/crest` repo, linked from blankfold.app (`website/apps.config.ts` entry, a separate task in the website repo).
 - README: install, SHA-256 check, "Open Anyway" steps, build from source (copy Hush's structure).
 - Login item (`SMAppService.mainApp`) works ad-hoc, as in Hush. Local notifications with an ad-hoc signature: [Verify in M10] (risk K-5).
 
@@ -717,6 +717,9 @@ Each milestone names the model and reasoning effort to start its session with (s
   - Verified on macOS 27: `release.sh` produces `Steady-1.0.0.dmg` (x86_64 + arm64) and a checksum that `shasum -c` accepts; the binary audit passes; 361 tests in 42 suites. Privacy run (§9.4), partial: a copy of the release app under its own bundle ID ran for about 90 s on first launch (nothing clicked); `lsof` and `nettop` showed no sockets (both checked against a process that had one).
   - Not verified: install on a clean user account with the README steps (done-when); a privacy run over a real session, with timer, export/import and reminders; the DMG window, the app icon in Finder and the new glyph in the live menu bar; macOS 14. Publishing the GitHub release and the website entry are separate.
 
+### Rename to Crest (after M12)
+- **As built (2026-12-19):** product name Crest everywhere the user sees it (D-01): app, `Crest.app`, project and scheme, menu bar, About, onboarding, alerts, both languages, DMG name, volume and window, README, releases URL `https://github.com/blankfold/crest/releases/latest`. The "As built" notes above keep the old name, as written at the time. Verified: 361 tests in 42 suites, privacy audit, profile guard and script self-test pass; `release.sh` produces `Crest-1.0.0.dmg` and a matching `.sha256`; a Debug build of Crest under a test bundle ID read an invented Abitur data file written and first read by the pre-rename app, and left it unchanged. Not verified: the Finder window of the DMG and the renamed UI by eye; notifications, login item and an in-place replacement of an installed `Steady.app`; macOS 14 and 26. The GitHub repo is `Blankfold/crest` (renamed the same day) and stays public (owner).
+
 ---
 
 ## 12. Risks
@@ -740,5 +743,5 @@ Each milestone names the model and reasoning effort to start its session with (s
 - [ ] Seminarkurs and BLL (not in §6): when the BLL comes from a Seminarkurs, may its two half-year courses also be entered as ordinary courses, and are they countable in Block I when the BLL is not counted? M3 takes the BLL only from the profile state; Seminarkurs enrollments are ordinary courses. **For setup decided (owner, 2026-12-16):** the Seminarkurs is offered only as the BLL, not as a course, so it can't count twice. The rule question stays open: ask the Oberstufenberater (it matters if a Seminarkurs isn't used as the BLL).
 - [x] Language change and stored names (M11, owner, 2026-12-18): subject and half-year names that still equal a catalog name in some language follow the app language; other names stay.
 - [ ] §5.4 mentions generic setup and report views for profiles without their own. No shipped profile needs them; M6 built no generic setup form.
-- [ ] Trademark check for "Steady" (DPMA, EUIPO) before the website announces it.
+- [ ] Trademark check for "Crest" (DPMA, EUIPO) before the website announces it.
 - [x] Final accent values (M5): see D-41.

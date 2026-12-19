@@ -35,8 +35,8 @@ struct LanguageStep: View {
             .labelsHidden()
             if model.needsRelaunch {
                 StepNote(model.draft == nil
-                    ? "Steady relaunches to switch languages."
-                    : "Steady relaunches to switch languages, and setup starts over.")
+                    ? "Crest relaunches to switch languages."
+                    : "Crest relaunches to switch languages, and setup starts over.")
             }
         }
     }
@@ -49,7 +49,7 @@ struct BackupOffer: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: Spacing.s) {
-            Text("Steady found a backup from \(backup.date.formatted(date: .long, time: .shortened)).")
+            Text("Crest found a backup from \(backup.date.formatted(date: .long, time: .shortened)).")
             StepNote("Restore it to get your data back, or continue to start over. If you start over, newer backups eventually replace it.")
             Button("Restore Backup") {
                 Task { await model.restoreBackup() }
@@ -168,9 +168,9 @@ struct ReminderControls: View {
             .disabled(!isOn)
             StepNote("One notification the evening before each exam, nothing else.")
             if isOn, access == .denied {
-                blockedNote("Notifications are turned off for Steady, so no reminder will arrive. You can allow them in System Settings.")
+                blockedNote("Notifications are turned off for Crest, so no reminder will arrive. You can allow them in System Settings.")
             } else if isOn, access == .unavailable {
-                blockedNote("macOS didn't let Steady ask for permission to send notifications, so no reminder will arrive.")
+                blockedNote("macOS didn't let Crest ask for permission to send notifications, so no reminder will arrive.")
             }
         }
         .task { await refreshAccess() }
@@ -205,9 +205,9 @@ struct LoginStep: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: Spacing.m) {
-            Toggle("Open Steady when you log in", isOn: $model.launchAtLogin)
+            Toggle("Open Crest when you log in", isOn: $model.launchAtLogin)
                 .toggleStyle(.switch)
-            StepNote("Steady lives in the menu bar, so your next exam stays in view. You can change this in Settings.")
+            StepNote("Crest lives in the menu bar, so your next exam stays in view. You can change this in Settings.")
         }
     }
 }

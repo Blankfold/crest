@@ -23,7 +23,7 @@ final class AppModel {
         case ready
         /// The data file couldn't be read; the store moved it aside, nothing was overwritten.
         case setAside
-        /// The data file is from a newer Steady or names an unknown profile; left untouched,
+        /// The data file is from a newer Crest or names an unknown profile; left untouched,
         /// nothing is saved.
         case unsupported
         /// The data folder couldn't be opened or read.
@@ -187,7 +187,7 @@ final class AppModel {
         await loadTimer(from: store)
     }
 
-    /// Removes all data and backups; Steady is then as before setup.
+    /// Removes all data and backups; Crest is then as before setup.
     func eraseAllData() async throws {
         guard canReplaceData, let store else { throw SetupError.unavailable }
         isReplacing = true

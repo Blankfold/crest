@@ -1,4 +1,4 @@
-# Steady
+# Crest
 
 **Know what's next. Study steadily. See what it did.**
 
@@ -15,46 +15,46 @@ Requires macOS 14 Sonoma or later. Universal (Apple silicon + Intel).
 
 ## Download and install
 
-> **Steady is not notarized by Apple.** The release build has only an ad-hoc signature (no Apple Developer ID), so Apple has not checked it for malware and macOS cannot confirm who built it. macOS will block it the first time you open it. If you are not comfortable allowing that, [build it from source](#build-from-source) instead.
+> **Crest is not notarized by Apple.** The release build has only an ad-hoc signature (no Apple Developer ID), so Apple has not checked it for malware and macOS cannot confirm who built it. macOS will block it the first time you open it. If you are not comfortable allowing that, [build it from source](#build-from-source) instead.
 
 ### 1. Download
 
-Get `Steady-<version>.dmg` and `Steady-<version>.dmg.sha256` from this repository's [Releases page](https://github.com/Blankfold/steady/releases).
+Get `Crest-<version>.dmg` and `Crest-<version>.dmg.sha256` from this repository's [Releases page](https://github.com/Blankfold/crest/releases).
 
 ### 2. Verify the SHA-256
 
 With both files in your Downloads folder, run this in Terminal:
 
 ```bash
-cd ~/Downloads && shasum -a 256 -c Steady-*.dmg.sha256
+cd ~/Downloads && shasum -a 256 -c Crest-*.dmg.sha256
 ```
 
-It must print `Steady-<version>.dmg: OK`. If it does not, delete the download and do not open it. A matching checksum shows the file arrived exactly as published. It is not a substitute for notarization.
+It must print `Crest-<version>.dmg: OK`. If it does not, delete the download and do not open it. A matching checksum shows the file arrived exactly as published. It is not a substitute for notarization.
 
 ### 3. Install
 
-Open the DMG, drag **Steady** onto the **Applications** shortcut, then eject the DMG. Run Steady from Applications, not from the DMG.
+Open the DMG, drag **Crest** onto the **Applications** shortcut, then eject the DMG. Run Crest from Applications, not from the DMG.
 
 ### 4. Allow it to open
 
-1. Open Steady from Applications. macOS warns that it could not verify the app. Click **Done** (not *Move to Trash*).
+1. Open Crest from Applications. macOS warns that it could not verify the app. Click **Done** (not *Move to Trash*).
 2. Choose Apple menu > **System Settings** > **Privacy & Security**, then scroll down to **Security**.
-3. Next to the message about Steady, click **Open Anyway**. The button is there for about an hour after step 1; if it is gone, open Steady again.
+3. Next to the message about Crest, click **Open Anyway**. The button is there for about an hour after step 1; if it is gone, open Crest again.
 4. Confirm in the dialog that appears and enter your login password if asked.
 
-On first launch Steady opens a short setup; after that it lives in the menu bar. You only need to allow it once per downloaded version. On a Mac managed by your company or school, this option may be unavailable.
+On first launch Crest opens a short setup; after that it lives in the menu bar. You only need to allow it once per downloaded version. On a Mac managed by your company or school, this option may be unavailable.
 
 See Apple's [Open a Mac app from an unknown developer](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac).
 
 ### Updating
 
-Steady never checks for updates by itself, because it never uses the network. **Check for Updates…** in Settings › About only opens the [latest release](https://github.com/blankfold/steady/releases/latest) in your browser. To update, quit Steady, replace the app in Applications and allow it again as above. Your data stays. Afterwards, check that **Launch at login** is still on.
+Crest never checks for updates by itself, because it never uses the network. **Check for Updates…** in Settings › About only opens the [latest release](https://github.com/blankfold/crest/releases/latest) in your browser. To update, quit Crest, replace the app in Applications and allow it again as above. Your data stays. Afterwards, check that **Launch at login** is still on.
 
 ## Your data
 
-Everything stays in the app's sandbox container, `~/Library/Containers/app.blankfold.steady/`, with automatic backups. Settings › Data exports, imports, restores and erases it.
+Everything stays in the app's sandbox container, `~/Library/Containers/app.blankfold.steady/`, with automatic backups. Crest was called Steady during development; the bundle ID, this folder, the file names in it (`steady.json`) and the `.steady.json` ending of exports keep the old name, so existing data carries over. If you still have a `Steady.app`, quit it and move it to the Trash before using Crest. Settings › Data exports, imports, restores and erases it.
 
-To uninstall, turn off **Launch at login**, quit Steady and move it to the Trash. To remove your data too, use Settings › Data › Erase All Data first.
+To uninstall, turn off **Launch at login**, quit Crest and move it to the Trash. To remove your data too, use Settings › Data › Erase All Data first.
 
 ## Privacy
 
@@ -65,19 +65,19 @@ The app is sandboxed without a network entitlement, so macOS itself blocks conne
 You need Xcode with Swift 6 (16 or later) and [XcodeGen](https://github.com/yonaskolb/XcodeGen) (`brew install xcodegen`). The Xcode project is generated from `project.yml` and is not committed.
 
 ```bash
-git clone https://github.com/Blankfold/steady.git && cd steady
+git clone https://github.com/Blankfold/crest.git && cd crest
 ```
 
 ```bash
-xcodegen generate && open Steady.xcodeproj
+xcodegen generate && open Crest.xcodeproj
 ```
 
-Then pick the **Steady** scheme and press ⌘R.
+Then pick the **Crest** scheme and press ⌘R.
 
 From the command line, build and test:
 
 ```bash
-xcodegen generate && xcodebuild -project Steady.xcodeproj -scheme Steady -destination 'platform=macOS' -derivedDataPath build test
+xcodegen generate && xcodebuild -project Crest.xcodeproj -scheme Crest -destination 'platform=macOS' -derivedDataPath build test
 ```
 
 ```bash
@@ -92,10 +92,12 @@ If `xcodebuild` says the active developer directory is the Command Line Tools, p
 Scripts/release.sh
 ```
 
-This does a clean universal Release build, signs it ad-hoc with Hardened Runtime and the sandbox entitlements, checks signature, entitlements, architectures, local paths and the privacy audit, and writes `build/release/Steady-<version>.dmg` plus its `.sha256`. Finder lays out the window, so run it in a logged-in session. The version is `MARKETING_VERSION` in `project.yml`.
+This does a clean universal Release build, signs it ad-hoc with Hardened Runtime and the sandbox entitlements, checks signature, entitlements, architectures, local paths and the privacy audit, and writes `build/release/Crest-<version>.dmg` plus its `.sha256`. Finder lays out the window, so run it in a logged-in session. The version is `MARKETING_VERSION` in `project.yml`.
 
 Before publishing, do the network check: run the release build for a session with Little Snitch, LuLu or `nettop -p <pid>` and put "no connections" in the release notes.
 
 Icons and the DMG background come from `Design/*.svg`; after changing them run `Scripts/make-icons.sh` (needs `brew install librsvg`).
+
+The source folders and modules (`Steady/`, `SteadyCore`, `SteadyTests`) also keep the old name.
 
 See [PLAN.md](PLAN.md) for decisions, rules and how distribution changes with an Apple Developer account (section 10).

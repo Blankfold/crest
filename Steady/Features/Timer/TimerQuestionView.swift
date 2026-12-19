@@ -57,7 +57,7 @@ struct TimerQuestionView: View {
     private var message: LocalizedStringKey {
         switch question {
         case .gap(let since):
-            "The timer kept running, but Steady heard nothing from your Mac after \(since.formatted(date: .omitted, time: .shortened))."
+            "The timer kept running, but Crest heard nothing from your Mac after \(since.formatted(date: .omitted, time: .shortened))."
         case .longSession:
             "Keep all of it, or choose when you stopped studying."
         }

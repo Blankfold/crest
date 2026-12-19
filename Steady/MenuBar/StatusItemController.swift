@@ -106,14 +106,14 @@ final class StatusItemController: NSObject, NSPopoverDelegate {
     private static func spoken(_ label: MenuBarLabel) -> String {
         switch label {
         case .icon:
-            return String(localized: "Steady")
+            return String(localized: "Crest")
         case .exam(let name, let days):
-            return String(localized: "Steady, next exam: \(name), \(StudyText.countdown(days: days))")
+            return String(localized: "Crest, next exam: \(name), \(StudyText.countdown(days: days))")
         case .timer(let name, let minutes, let isPaused):
             let time = StudyText.spokenDuration(TimeInterval(minutes * 60))
             return isPaused
-                ? String(localized: "Steady, timer paused: \(time), \(name)")
-                : String(localized: "Steady, timer running: \(time), \(name)")
+                ? String(localized: "Crest, timer paused: \(time), \(name)")
+                : String(localized: "Crest, timer running: \(time), \(name)")
         }
     }
 

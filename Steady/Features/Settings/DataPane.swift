@@ -29,7 +29,7 @@ struct DataPane: View {
                         .disabled(!model.canReplaceData)
                 }
             } footer: {
-                footnote("An export holds all your subjects, exams, grades and study time. Importing replaces what is in Steady.")
+                footnote("An export holds all your subjects, exams, grades and study time. Importing replaces what is in Crest.")
             }
             Section {
                 LabeledContent("Restore") {
@@ -48,7 +48,7 @@ struct DataPane: View {
             } header: {
                 Text("Backups")
             } footer: {
-                footnote("Steady keeps backups on this Mac by itself, and makes one before every import or restore.")
+                footnote("Crest keeps backups on this Mac by itself, and makes one before every import or restore.")
             }
             Section {
                 LabeledContent("All data and backups") {
@@ -86,9 +86,9 @@ struct DataPane: View {
         } message: { action in
             switch action {
             case .importFile:
-                Text("Everything in Steady is replaced by the file. A backup of your current data is made first.")
+                Text("Everything in Crest is replaced by the file. A backup of your current data is made first.")
             case .restore(let backup):
-                Text("Everything in Steady is replaced by the backup from \(DataActions.date(of: backup)). A backup of your current data is made first.")
+                Text("Everything in Crest is replaced by the backup from \(DataActions.date(of: backup)). A backup of your current data is made first.")
             case .erase:
                 Text("Your subjects, exams, grades, study time and all backups are deleted from this Mac. This can't be undone. Files you exported stay.")
             }
@@ -119,7 +119,7 @@ struct DataPane: View {
         guard let url = DataActions.chooseExportFile() else { return }
         run({ try await model.export(to: url) }) { error in
             DataActions.log(error)
-            return String(localized: "Steady couldn't export your data.")
+            return String(localized: "Crest couldn't export your data.")
         }
     }
 
@@ -140,7 +140,7 @@ struct DataPane: View {
     private func restore(_ backup: BackupFile) {
         run({ try await model.restore(backup) }) { error in
             DataActions.log(error)
-            return String(localized: "Steady couldn't restore that backup.")
+            return String(localized: "Crest couldn't restore that backup.")
         }
     }
 
@@ -150,7 +150,7 @@ struct DataPane: View {
             setUp()
         }) { error in
             DataActions.log(error)
-            return String(localized: "Steady couldn't erase everything. Some files may still be there.")
+            return String(localized: "Crest couldn't erase everything. Some files may still be there.")
         }
     }
 

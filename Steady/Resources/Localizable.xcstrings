@@ -871,7 +871,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wenn du Steady jetzt beendest, gehen sie verloren."
+            "value" : "Wenn du Crest jetzt beendest, gehen sie verloren."
           }
         },
         "en" : {
@@ -946,18 +946,18 @@
         }
       }
     },
-    "Let Steady choose" : {
+    "Let Crest choose" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady entscheiden lassen"
+            "value" : "Crest entscheiden lassen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Let Steady choose"
+            "value" : "Let Crest choose"
           }
         }
       }
@@ -1410,50 +1410,50 @@
         }
       }
     },
-    "Open Steady" : {
+    "Open Crest" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady öffnen"
+            "value" : "Crest öffnen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Steady"
+            "value" : "Open Crest"
           }
         }
       }
     },
-    "Open Steady when you log in" : {
+    "Open Crest when you log in" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady beim Anmelden öffnen"
+            "value" : "Crest beim Anmelden öffnen"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open Steady when you log in"
+            "value" : "Open Crest when you log in"
           }
         }
       }
     },
-    "Opens the releases page in your browser. Steady itself never goes online." : {
+    "Opens the releases page in your browser. Crest itself never goes online." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Öffnet die Release-Seite in deinem Browser. Steady selbst geht nie online."
+            "value" : "Öffnet die Release-Seite in deinem Browser. Crest selbst geht nie online."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opens the releases page in your browser. Steady itself never goes online."
+            "value" : "Opens the releases page in your browser. Crest itself never goes online."
           }
         }
       }
@@ -1618,18 +1618,18 @@
         }
       }
     },
-    "Quit Steady" : {
+    "Quit Crest" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady beenden"
+            "value" : "Crest beenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quit Steady"
+            "value" : "Quit Crest"
           }
         }
       }
@@ -1650,18 +1650,18 @@
         }
       }
     },
-    "Relaunch Steady to change the language?" : {
+    "Relaunch Crest to change the language?" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady neu starten, um die Sprache zu ändern?"
+            "value" : "Crest neu starten, um die Sprache zu ändern?"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Relaunch Steady to change the language?"
+            "value" : "Relaunch Crest to change the language?"
           }
         }
       }
@@ -1810,34 +1810,34 @@
         }
       }
     },
-    "Set Up Steady" : {
+    "Set Up Crest" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady einrichten"
+            "value" : "Crest einrichten"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Set Up Steady"
+            "value" : "Set Up Crest"
           }
         }
       }
     },
-    "Set Up Steady…" : {
+    "Set Up Crest…" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady einrichten …"
+            "value" : "Crest einrichten …"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Set Up Steady…"
+            "value" : "Set Up Crest…"
           }
         }
       }
@@ -1890,242 +1890,242 @@
         }
       }
     },
-    "Steady" : {
+    "Crest" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady"
+            "value" : "Crest"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady"
+            "value" : "Crest"
           }
         }
       }
     },
-    "Steady couldn't change this setting." : {
+    "Crest couldn't change this setting." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte diese Einstellung nicht ändern."
+            "value" : "Crest konnte diese Einstellung nicht ändern."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't change this setting."
+            "value" : "Crest couldn't change this setting."
           }
         }
       }
     },
-    "Steady couldn't open its data folder." : {
+    "Crest couldn't open its data folder." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte seinen Datenordner nicht öffnen."
+            "value" : "Crest konnte seinen Datenordner nicht öffnen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't open its data folder."
+            "value" : "Crest couldn't open its data folder."
           }
         }
       }
     },
-    "Steady couldn't read its data file. It was set aside; nothing was overwritten." : {
+    "Crest couldn't read its data file. It was set aside; nothing was overwritten." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte seine Datendatei nicht lesen. Sie wurde beiseitegelegt; nichts wurde überschrieben."
+            "value" : "Crest konnte seine Datendatei nicht lesen. Sie wurde beiseitegelegt; nichts wurde überschrieben."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't read its data file. It was set aside; nothing was overwritten."
+            "value" : "Crest couldn't read its data file. It was set aside; nothing was overwritten."
           }
         }
       }
     },
-    "Steady couldn't relaunch itself. Quit it and open it again." : {
+    "Crest couldn't relaunch itself. Quit it and open it again." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte sich nicht neu starten. Beende es und öffne es erneut."
+            "value" : "Crest konnte sich nicht neu starten. Beende es und öffne es erneut."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't relaunch itself. Quit it and open it again."
+            "value" : "Crest couldn't relaunch itself. Quit it and open it again."
           }
         }
       }
     },
-    "Steady couldn't restore that backup." : {
+    "Crest couldn't restore that backup." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte dieses Backup nicht wiederherstellen."
+            "value" : "Crest konnte dieses Backup nicht wiederherstellen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't restore that backup."
+            "value" : "Crest couldn't restore that backup."
           }
         }
       }
     },
-    "Steady couldn't save your latest changes." : {
+    "Crest couldn't save your latest changes." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte deine letzten Änderungen nicht speichern."
+            "value" : "Crest konnte deine letzten Änderungen nicht speichern."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't save your latest changes."
+            "value" : "Crest couldn't save your latest changes."
           }
         }
       }
     },
-    "Steady couldn't save your latest changes. It tries again with your next change." : {
+    "Crest couldn't save your latest changes. It tries again with your next change." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte deine letzten Änderungen nicht speichern. Bei deiner nächsten Änderung versucht Steady es erneut."
+            "value" : "Crest konnte deine letzten Änderungen nicht speichern. Bei deiner nächsten Änderung versucht Crest es erneut."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't save your latest changes. It tries again with your next change."
+            "value" : "Crest couldn't save your latest changes. It tries again with your next change."
           }
         }
       }
     },
-    "Steady couldn't save your setup. Try again." : {
+    "Crest couldn't save your setup. Try again." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte deine Einrichtung nicht speichern. Versuch es noch einmal."
+            "value" : "Crest konnte deine Einrichtung nicht speichern. Versuch es noch einmal."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't save your setup. Try again."
+            "value" : "Crest couldn't save your setup. Try again."
           }
         }
       }
     },
-    "Steady couldn't set itself to open at login. You can try again in Settings." : {
+    "Crest couldn't set itself to open at login. You can try again in Settings." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte sich nicht zum Öffnen beim Anmelden eintragen. Du kannst es in den Einstellungen erneut versuchen."
+            "value" : "Crest konnte sich nicht zum Öffnen beim Anmelden eintragen. Du kannst es in den Einstellungen erneut versuchen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't set itself to open at login. You can try again in Settings."
+            "value" : "Crest couldn't set itself to open at login. You can try again in Settings."
           }
         }
       }
     },
-    "Steady found a backup from %@." : {
+    "Crest found a backup from %@." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady hat ein Backup vom %@ gefunden."
+            "value" : "Crest hat ein Backup vom %@ gefunden."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady found a backup from %@."
+            "value" : "Crest found a backup from %@."
           }
         }
       }
     },
-    "Steady isn't set up yet." : {
+    "Crest isn't set up yet." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady ist noch nicht eingerichtet."
+            "value" : "Crest ist noch nicht eingerichtet."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady isn't set up yet."
+            "value" : "Crest isn't set up yet."
           }
         }
       }
     },
-    "Steady lives in the menu bar, so your next exam stays in view. You can change this in Settings." : {
+    "Crest lives in the menu bar, so your next exam stays in view. You can change this in Settings." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady lebt in der Menüleiste, damit du deine nächste Prüfung im Blick hast. Du kannst das in den Einstellungen ändern."
+            "value" : "Crest lebt in der Menüleiste, damit du deine nächste Prüfung im Blick hast. Du kannst das in den Einstellungen ändern."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady lives in the menu bar, so your next exam stays in view. You can change this in Settings."
+            "value" : "Crest lives in the menu bar, so your next exam stays in view. You can change this in Settings."
           }
         }
       }
     },
-    "Steady relaunches to switch languages, and setup starts over." : {
+    "Crest relaunches to switch languages, and setup starts over." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady startet neu, um die Sprache zu wechseln, und die Einrichtung beginnt von vorn."
+            "value" : "Crest startet neu, um die Sprache zu wechseln, und die Einrichtung beginnt von vorn."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady relaunches to switch languages, and setup starts over."
+            "value" : "Crest relaunches to switch languages, and setup starts over."
           }
         }
       }
     },
-    "Steady relaunches to switch languages." : {
+    "Crest relaunches to switch languages." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady startet neu, um die Sprache zu wechseln."
+            "value" : "Crest startet neu, um die Sprache zu wechseln."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady relaunches to switch languages."
+            "value" : "Crest relaunches to switch languages."
           }
         }
       }
@@ -2306,18 +2306,18 @@
         }
       }
     },
-    "To open Steady at login, allow it in System Settings under Login Items." : {
+    "To open Crest at login, allow it in System Settings under Login Items." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Damit Steady beim Anmelden öffnet, erlaube es in den Systemeinstellungen unter „Anmeldeobjekte“."
+            "value" : "Damit Crest beim Anmelden öffnet, erlaube es in den Systemeinstellungen unter „Anmeldeobjekte“."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To open Steady at login, allow it in System Settings under Login Items."
+            "value" : "To open Crest at login, allow it in System Settings under Login Items."
           }
         }
       }
@@ -4989,7 +4989,7 @@
         }
       }
     },
-    "The timer kept running, but Steady heard nothing from your Mac after %@." : {
+    "The timer kept running, but Crest heard nothing from your Mac after %@." : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
@@ -5001,7 +5001,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The timer kept running, but Steady heard nothing from your Mac after %@."
+            "value" : "The timer kept running, but Crest heard nothing from your Mac after %@."
           }
         }
       }
@@ -5023,70 +5023,70 @@
         }
       }
     },
-    "Steady, next exam: %@, %@" : {
+    "Crest, next exam: %@, %@" : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady, nächste Prüfung: %@, %@"
+            "value" : "Crest, nächste Prüfung: %@, %@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady, next exam: %@, %@"
+            "value" : "Crest, next exam: %@, %@"
           }
         }
       }
     },
-    "Steady, timer paused: %@, %@" : {
+    "Crest, timer paused: %@, %@" : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady, Timer pausiert: %@, %@"
+            "value" : "Crest, Timer pausiert: %@, %@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady, timer paused: %@, %@"
+            "value" : "Crest, timer paused: %@, %@"
           }
         }
       }
     },
-    "Steady, timer running: %@, %@" : {
+    "Crest, timer running: %@, %@" : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady, Timer läuft: %@, %@"
+            "value" : "Crest, Timer läuft: %@, %@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady, timer running: %@, %@"
+            "value" : "Crest, timer running: %@, %@"
           }
         }
       }
     },
-    "Steady can't use its data right now. Open Steady to see why." : {
+    "Crest can't use its data right now. Open Crest to see why." : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady kann seine Daten gerade nicht verwenden. Öffne Steady, um den Grund zu sehen."
+            "value" : "Crest kann seine Daten gerade nicht verwenden. Öffne Crest, um den Grund zu sehen."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady can't use its data right now. Open Steady to see why."
+            "value" : "Crest can't use its data right now. Open Crest to see why."
           }
         }
       }
@@ -5210,19 +5210,19 @@
         }
       }
     },
-    "Add your subjects in Steady first." : {
+    "Add your subjects in Crest first." : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lege zuerst deine Fächer in Steady an."
+            "value" : "Lege zuerst deine Fächer in Crest an."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Add your subjects in Steady first."
+            "value" : "Add your subjects in Crest first."
           }
         }
       }
@@ -5295,19 +5295,19 @@
         }
       }
     },
-    "%lld more in Steady" : {
+    "%lld more in Crest" : {
       "extractionState" : "manual",
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld weitere in Steady"
+            "value" : "%lld weitere in Crest"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld more in Steady"
+            "value" : "%lld more in Crest"
           }
         }
       }
@@ -6219,13 +6219,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In Block I zählen %lld Kurse: alle Kurse der Leistungsfächer, die Pflichtkurse und die Kurse der mündlichen Prüfungsfächer, dann die besten übrigen. Steady wählt die Kurse und die %lld doppelt gewerteten Leistungsfächer so, dass das Ergebnis so gut ist, wie die Regeln es erlauben. Du triffst diese Wahl nach dem letzten Halbjahr selbst; die von Steady ist ein Vorschlag."
+            "value" : "In Block I zählen %lld Kurse: alle Kurse der Leistungsfächer, die Pflichtkurse und die Kurse der mündlichen Prüfungsfächer, dann die besten übrigen. Crest wählt die Kurse und die %lld doppelt gewerteten Leistungsfächer so, dass das Ergebnis so gut ist, wie die Regeln es erlauben. Du triffst diese Wahl nach dem letzten Halbjahr selbst; die von Crest ist ein Vorschlag."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Block I counts %lld courses: every advanced course, the compulsory courses and the courses of the oral exam subjects, then the best of the rest. Steady picks the courses and the %lld advanced courses that count twice so that the result is as good as the rules allow. You make this choice yourself after the last half-year; Steady's is a suggestion."
+            "value" : "Block I counts %lld courses: every advanced course, the compulsory courses and the courses of the oral exam subjects, then the best of the rest. Crest picks the courses and the %lld advanced courses that count twice so that the result is as good as the rules allow. You make this choice yourself after the last half-year; Crest's is a suggestion."
           }
         }
       }
@@ -7330,18 +7330,18 @@
         }
       }
     },
-    "Only graded exams count, and only if Steady could see all the study time before them. Exams in your first 14 days and exams you excluded are left out." : {
+    "Only graded exams count, and only if Crest could see all the study time before them. Exams in your first 14 days and exams you excluded are left out." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Es zählen nur benotete Prüfungen, bei denen Steady die gesamte Lernzeit davor erfassen konnte. Prüfungen in deinen ersten 14 Tagen und ausgeschlossene Prüfungen bleiben außen vor."
+            "value" : "Es zählen nur benotete Prüfungen, bei denen Crest die gesamte Lernzeit davor erfassen konnte. Prüfungen in deinen ersten 14 Tagen und ausgeschlossene Prüfungen bleiben außen vor."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Only graded exams count, and only if Steady could see all the study time before them. Exams in your first 14 days and exams you excluded are left out."
+            "value" : "Only graded exams count, and only if Crest could see all the study time before them. Exams in your first 14 days and exams you excluded are left out."
           }
         }
       }
@@ -7378,18 +7378,18 @@
         }
       }
     },
-    "Notifications are turned off for Steady, so no reminder will arrive. You can allow them in System Settings." : {
+    "Notifications are turned off for Crest, so no reminder will arrive. You can allow them in System Settings." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mitteilungen sind für Steady ausgeschaltet, deshalb kommt keine Erinnerung an. Du kannst sie in den Systemeinstellungen erlauben."
+            "value" : "Mitteilungen sind für Crest ausgeschaltet, deshalb kommt keine Erinnerung an. Du kannst sie in den Systemeinstellungen erlauben."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Notifications are turned off for Steady, so no reminder will arrive. You can allow them in System Settings."
+            "value" : "Notifications are turned off for Crest, so no reminder will arrive. You can allow them in System Settings."
           }
         }
       }
@@ -7410,18 +7410,18 @@
         }
       }
     },
-    "macOS didn't let Steady ask for permission to send notifications, so no reminder will arrive." : {
+    "macOS didn't let Crest ask for permission to send notifications, so no reminder will arrive." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS hat Steady nicht nach der Erlaubnis für Mitteilungen fragen lassen, deshalb kommt keine Erinnerung an."
+            "value" : "macOS hat Crest nicht nach der Erlaubnis für Mitteilungen fragen lassen, deshalb kommt keine Erinnerung an."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "macOS didn't let Steady ask for permission to send notifications, so no reminder will arrive."
+            "value" : "macOS didn't let Crest ask for permission to send notifications, so no reminder will arrive."
           }
         }
       }
@@ -7490,18 +7490,18 @@
         }
       }
     },
-    "An export holds all your subjects, exams, grades and study time. Importing replaces what is in Steady." : {
+    "An export holds all your subjects, exams, grades and study time. Importing replaces what is in Crest." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ein Export enthält alle Fächer, Prüfungen, Noten und Lernzeiten. Ein Import ersetzt, was in Steady ist."
+            "value" : "Ein Export enthält alle Fächer, Prüfungen, Noten und Lernzeiten. Ein Import ersetzt, was in Crest ist."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "An export holds all your subjects, exams, grades and study time. Importing replaces what is in Steady."
+            "value" : "An export holds all your subjects, exams, grades and study time. Importing replaces what is in Crest."
           }
         }
       }
@@ -7586,18 +7586,18 @@
         }
       }
     },
-    "Steady keeps backups on this Mac by itself, and makes one before every import or restore." : {
+    "Crest keeps backups on this Mac by itself, and makes one before every import or restore." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady legt auf diesem Mac selbst Backups an, auch vor jedem Import und jeder Wiederherstellung."
+            "value" : "Crest legt auf diesem Mac selbst Backups an, auch vor jedem Import und jeder Wiederherstellung."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady keeps backups on this Mac by itself, and makes one before every import or restore."
+            "value" : "Crest keeps backups on this Mac by itself, and makes one before every import or restore."
           }
         }
       }
@@ -7714,34 +7714,34 @@
         }
       }
     },
-    "Everything in Steady is replaced by the file. A backup of your current data is made first." : {
+    "Everything in Crest is replaced by the file. A backup of your current data is made first." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles in Steady wird durch die Datei ersetzt. Vorher wird ein Backup deiner jetzigen Daten angelegt."
+            "value" : "Alles in Crest wird durch die Datei ersetzt. Vorher wird ein Backup deiner jetzigen Daten angelegt."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Everything in Steady is replaced by the file. A backup of your current data is made first."
+            "value" : "Everything in Crest is replaced by the file. A backup of your current data is made first."
           }
         }
       }
     },
-    "Everything in Steady is replaced by the backup from %@. A backup of your current data is made first." : {
+    "Everything in Crest is replaced by the backup from %@. A backup of your current data is made first." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alles in Steady wird durch das Backup vom %@ ersetzt. Vorher wird ein Backup deiner jetzigen Daten angelegt."
+            "value" : "Alles in Crest wird durch das Backup vom %@ ersetzt. Vorher wird ein Backup deiner jetzigen Daten angelegt."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Everything in Steady is replaced by the backup from %@. A backup of your current data is made first."
+            "value" : "Everything in Crest is replaced by the backup from %@. A backup of your current data is made first."
           }
         }
       }
@@ -7762,34 +7762,34 @@
         }
       }
     },
-    "Steady couldn't export your data." : {
+    "Crest couldn't export your data." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte deine Daten nicht exportieren."
+            "value" : "Crest konnte deine Daten nicht exportieren."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't export your data."
+            "value" : "Crest couldn't export your data."
           }
         }
       }
     },
-    "Steady couldn't erase everything. Some files may still be there." : {
+    "Crest couldn't erase everything. Some files may still be there." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte nicht alles löschen. Einige Dateien sind vielleicht noch da."
+            "value" : "Crest konnte nicht alles löschen. Einige Dateien sind vielleicht noch da."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't erase everything. Some files may still be there."
+            "value" : "Crest couldn't erase everything. Some files may still be there."
           }
         }
       }
@@ -7810,50 +7810,50 @@
         }
       }
     },
-    "This version of Steady can't use your data" : {
+    "This version of Crest can't use your data" : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Version von Steady kann deine Daten nicht verwenden"
+            "value" : "Diese Version von Crest kann deine Daten nicht verwenden"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This version of Steady can't use your data"
+            "value" : "This version of Crest can't use your data"
           }
         }
       }
     },
-    "It may be from a newer version of Steady. It was left untouched, and changes aren't saved." : {
+    "It may be from a newer version of Crest. It was left untouched, and changes aren't saved." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sie stammen vielleicht von einer neueren Version von Steady. Sie bleiben unverändert, und Änderungen werden nicht gespeichert."
+            "value" : "Sie stammen vielleicht von einer neueren Version von Crest. Sie bleiben unverändert, und Änderungen werden nicht gespeichert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "It may be from a newer version of Steady. It was left untouched, and changes aren't saved."
+            "value" : "It may be from a newer version of Crest. It was left untouched, and changes aren't saved."
           }
         }
       }
     },
-    "Quit Steady and open it again. Your files were not changed." : {
+    "Quit Crest and open it again. Your files were not changed." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Beende Steady und öffne es erneut. Deine Dateien wurden nicht verändert."
+            "value" : "Beende Crest und öffne es erneut. Deine Dateien wurden nicht verändert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quit Steady and open it again. Your files were not changed."
+            "value" : "Quit Crest and open it again. Your files were not changed."
           }
         }
       }
@@ -7874,18 +7874,18 @@
         }
       }
     },
-    "There is no backup. Quit and reopen Steady to set it up again." : {
+    "There is no backup. Quit and reopen Crest to set it up again." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Es gibt kein Backup. Beende Steady und öffne es erneut, um es neu einzurichten."
+            "value" : "Es gibt kein Backup. Beende Crest und öffne es erneut, um es neu einzurichten."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "There is no backup. Quit and reopen Steady to set it up again."
+            "value" : "There is no backup. Quit and reopen Crest to set it up again."
           }
         }
       }
@@ -7906,18 +7906,18 @@
         }
       }
     },
-    "Steady continues with the backup. The file it couldn't use is set aside or backed up first." : {
+    "Crest continues with the backup. The file it couldn't use is set aside or backed up first." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady macht mit dem Backup weiter. Die Datei, die es nicht verwenden konnte, wird vorher beiseitegelegt oder gesichert."
+            "value" : "Crest macht mit dem Backup weiter. Die Datei, die es nicht verwenden konnte, wird vorher beiseitegelegt oder gesichert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady continues with the backup. The file it couldn't use is set aside or backed up first."
+            "value" : "Crest continues with the backup. The file it couldn't use is set aside or backed up first."
           }
         }
       }
@@ -7938,82 +7938,82 @@
         }
       }
     },
-    "This file isn't Steady data, or it is damaged. Nothing was changed." : {
+    "This file isn't Crest data, or it is damaged. Nothing was changed." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Datei enthält keine Steady-Daten oder ist beschädigt. Nichts wurde geändert."
+            "value" : "Diese Datei enthält keine Crest-Daten oder ist beschädigt. Nichts wurde geändert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This file isn't Steady data, or it is damaged. Nothing was changed."
+            "value" : "This file isn't Crest data, or it is damaged. Nothing was changed."
           }
         }
       }
     },
-    "This file is from a newer version of Steady. Nothing was changed." : {
+    "This file is from a newer version of Crest. Nothing was changed." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Datei stammt von einer neueren Version von Steady. Nichts wurde geändert."
+            "value" : "Diese Datei stammt von einer neueren Version von Crest. Nichts wurde geändert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This file is from a newer version of Steady. Nothing was changed."
+            "value" : "This file is from a newer version of Crest. Nothing was changed."
           }
         }
       }
     },
-    "This file uses a grading system this version of Steady doesn't know. Nothing was changed." : {
+    "This file uses a grading system this version of Crest doesn't know. Nothing was changed." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Datei verwendet ein Notensystem, das diese Version von Steady nicht kennt. Nichts wurde geändert."
+            "value" : "Diese Datei verwendet ein Notensystem, das diese Version von Crest nicht kennt. Nichts wurde geändert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This file uses a grading system this version of Steady doesn't know. Nothing was changed."
+            "value" : "This file uses a grading system this version of Crest doesn't know. Nothing was changed."
           }
         }
       }
     },
-    "Steady couldn't convert this file from an older version. Nothing was changed." : {
+    "Crest couldn't convert this file from an older version. Nothing was changed." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte diese Datei nicht aus einer älteren Version umwandeln. Nichts wurde geändert."
+            "value" : "Crest konnte diese Datei nicht aus einer älteren Version umwandeln. Nichts wurde geändert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't convert this file from an older version. Nothing was changed."
+            "value" : "Crest couldn't convert this file from an older version. Nothing was changed."
           }
         }
       }
     },
-    "Steady couldn't import that file. Nothing was changed." : {
+    "Crest couldn't import that file. Nothing was changed." : {
       "localizations" : {
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady konnte diese Datei nicht importieren. Nichts wurde geändert."
+            "value" : "Crest konnte diese Datei nicht importieren. Nichts wurde geändert."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Steady couldn't import that file. Nothing was changed."
+            "value" : "Crest couldn't import that file. Nothing was changed."
           }
         }
       }

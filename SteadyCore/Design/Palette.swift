@@ -1,6 +1,6 @@
 import Foundation
 
-/// The four appearances Steady draws in: the system's light/dark setting, each with and
+/// The four appearances Crest draws in: the system's light/dark setting, each with and
 /// without Increase Contrast (D-40: dark-first, follows the system).
 public enum Appearance: String, Sendable, CaseIterable {
     case dark
@@ -12,7 +12,7 @@ public enum Appearance: String, Sendable, CaseIterable {
     public var isIncreasedContrast: Bool { self == .darkIncreasedContrast || self == .lightIncreasedContrast }
 }
 
-/// Steady's colour tokens for one appearance (D-40, D-41). "Quiet notebook calm": warm
+/// Crest's colour tokens for one appearance (D-40, D-41). "Quiet notebook calm": warm
 /// neutral surfaces in three steps, three text roles, hairline separators, and one accent.
 ///
 /// Rules the tests enforce (`PaletteTests`):

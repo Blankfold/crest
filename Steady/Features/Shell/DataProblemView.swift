@@ -19,7 +19,7 @@ struct DataProblemView: View {
                         .font(SteadyFont.caption)
                         .foregroundStyle(SteadyColor.textSecondary)
                 } else if model.dataState == .setAside {
-                    Text("There is no backup. Quit and reopen Steady to set it up again.")
+                    Text("There is no backup. Quit and reopen Crest to set it up again.")
                         .font(SteadyFont.label)
                         .foregroundStyle(SteadyColor.textSecondary)
                 }
@@ -27,7 +27,7 @@ struct DataProblemView: View {
                     .buttonStyle(.steadySecondary)
                     .disabled(model.dataFolder == nil)
                 if restoreFailed {
-                    Text("Steady couldn't restore that backup.")
+                    Text("Crest couldn't restore that backup.")
                         .font(SteadyFont.label)
                         .foregroundStyle(SteadyColor.textPrimary)
                 }
@@ -37,26 +37,26 @@ struct DataProblemView: View {
             Button("Restore", role: .destructive, action: restore)
             Button("Cancel", role: .cancel) {}
         } message: {
-            Text("Steady continues with the backup. The file it couldn't use is set aside or backed up first.")
+            Text("Crest continues with the backup. The file it couldn't use is set aside or backed up first.")
         }
     }
 
     private var title: LocalizedStringKey {
         switch model.dataState {
         case .setAside: "Your data couldn't be read"
-        case .unsupported: "This version of Steady can't use your data"
-        default: "Steady couldn't open its data folder."
+        case .unsupported: "This version of Crest can't use your data"
+        default: "Crest couldn't open its data folder."
         }
     }
 
     private var message: LocalizedStringKey {
         switch model.dataState {
         case .setAside:
-            "Steady couldn't read its data file. It was set aside; nothing was overwritten."
+            "Crest couldn't read its data file. It was set aside; nothing was overwritten."
         case .unsupported:
-            "It may be from a newer version of Steady. It was left untouched, and changes aren't saved."
+            "It may be from a newer version of Crest. It was left untouched, and changes aren't saved."
         default:
-            "Quit Steady and open it again. Your files were not changed."
+            "Quit Crest and open it again. Your files were not changed."
         }
     }
 

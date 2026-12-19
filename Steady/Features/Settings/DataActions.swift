@@ -9,12 +9,12 @@ import UniformTypeIdentifiers
 enum DataActions {
     private static let logger = Logger(subsystem: "app.blankfold.steady", category: "data")
 
-    /// A save panel for `Steady <date>.steady.json`.
+    /// A save panel for `Crest <date>.steady.json`.
     static func chooseExportFile() -> URL? {
         let panel = NSSavePanel()
         panel.allowedContentTypes = [.json]
         let day = Date().formatted(.iso8601.year().month().day())
-        panel.nameFieldStringValue = "Steady \(day).steady.json"
+        panel.nameFieldStringValue = "Crest \(day).steady.json"
         return panel.runModal() == .OK ? panel.url : nil
     }
 
@@ -41,17 +41,17 @@ enum DataActions {
     static func importFailure(_ error: any Error) -> String {
         log(error)
         guard case Store.StoreError.document(let problem) = error else {
-            return String(localized: "Steady couldn't import that file. Nothing was changed.")
+            return String(localized: "Crest couldn't import that file. Nothing was changed.")
         }
         return switch problem {
         case .unreadable:
-            String(localized: "This file isn't Steady data, or it is damaged. Nothing was changed.")
+            String(localized: "This file isn't Crest data, or it is damaged. Nothing was changed.")
         case .schemaTooNew:
-            String(localized: "This file is from a newer version of Steady. Nothing was changed.")
+            String(localized: "This file is from a newer version of Crest. Nothing was changed.")
         case .unknownProfile:
-            String(localized: "This file uses a grading system this version of Steady doesn't know. Nothing was changed.")
+            String(localized: "This file uses a grading system this version of Crest doesn't know. Nothing was changed.")
         case .migrationFailed:
-            String(localized: "Steady couldn't convert this file from an older version. Nothing was changed.")
+            String(localized: "Crest couldn't convert this file from an older version. Nothing was changed.")
         }
     }
 

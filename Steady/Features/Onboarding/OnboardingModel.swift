@@ -83,7 +83,7 @@ final class OnboardingModel {
             onFinished()
         } catch {
             logger.error("Restoring a backup failed: \(error.localizedDescription, privacy: .private)")
-            errorMessage = "Steady couldn't restore that backup."
+            errorMessage = "Crest couldn't restore that backup."
         }
     }
 
@@ -144,7 +144,7 @@ final class OnboardingModel {
         } catch {
             isWorking = false
             logger.error("Relaunch failed: \(error.localizedDescription, privacy: .private)")
-            errorMessage = "Steady couldn't relaunch itself. Quit it and open it again."
+            errorMessage = "Crest couldn't relaunch itself. Quit it and open it again."
         }
     }
 
@@ -167,7 +167,7 @@ final class OnboardingModel {
             try await appModel.create(workspace)
         } catch {
             logger.error("Storing the setup failed: \(error.localizedDescription, privacy: .private)")
-            errorMessage = "Steady couldn't save your setup. Try again."
+            errorMessage = "Crest couldn't save your setup. Try again."
             return
         }
         let defaults = UserDefaults.standard
@@ -182,11 +182,11 @@ final class OnboardingModel {
         do {
             try LoginItem.set(true)
             if LoginItem.needsApproval {
-                tellAboutLoginItem(String(localized: "To open Steady at login, allow it in System Settings under Login Items."))
+                tellAboutLoginItem(String(localized: "To open Crest at login, allow it in System Settings under Login Items."))
             }
         } catch {
             logger.error("Login item registration failed: \(error.localizedDescription, privacy: .private)")
-            tellAboutLoginItem(String(localized: "Steady couldn't set itself to open at login. You can try again in Settings."))
+            tellAboutLoginItem(String(localized: "Crest couldn't set itself to open at login. You can try again in Settings."))
         }
     }
 

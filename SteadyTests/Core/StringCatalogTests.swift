@@ -10,7 +10,7 @@ struct StringCatalogTests {
 
     /// German texts that are rightly the same as the English: names, loanwords, pure symbols.
     private static func sameInBothIsFine(_ english: String) -> Bool {
-        let words: Set<String> = ["Steady", "OK", "Optional", "Backups", "Version %@ (%@)"]
+        let words: Set<String> = ["Crest", "OK", "Optional", "Backups", "Version %@ (%@)"]
         let withoutPlaceholders = english.replacing(/%(\d+\$)?(lld|@)/, with: "")
         return words.contains(english) || !withoutPlaceholders.contains(where: \.isLetter)
     }

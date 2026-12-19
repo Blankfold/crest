@@ -55,7 +55,7 @@ struct InsightsView: View {
                 table(shown)
                 Hairline()
                 note("This shows what happened together, not what caused it. One more exam can change it.")
-                note("Only graded exams count, and only if Steady could see all the study time before them. Exams in your first 14 days and exams you excluded are left out.")
+                note("Only graded exams count, and only if Crest could see all the study time before them. Exams in your first 14 days and exams you excluded are left out.")
             }
             .padding(Spacing.xl)
             .frame(maxWidth: 760, alignment: .leading)

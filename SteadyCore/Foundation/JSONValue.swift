@@ -2,7 +2,7 @@ import Foundation
 
 /// A JSON document as a plain value tree.
 ///
-/// Used where Steady must handle JSON without a Swift type for it: schema migrations work on
+/// Used where Crest must handle JSON without a Swift type for it: schema migrations work on
 /// the stored tree (old types no longer exist, PLAN §4.3), and a profile's private state is
 /// embedded in `steady.json` as readable JSON instead of an opaque blob (§5.1).
 public enum JSONValue: Sendable, Hashable {

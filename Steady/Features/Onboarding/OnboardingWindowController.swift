@@ -32,7 +32,7 @@ final class OnboardingWindowController: NSObject, NSWindowDelegate {
         let content = NSHostingController(rootView: OnboardingView(model: model))
         content.sizingOptions = []
         let window = NSWindow(contentViewController: content)
-        window.title = String(localized: "Set Up Steady")
+        window.title = String(localized: "Set Up Crest")
         window.styleMask = [.titled, .closable, .miniaturizable, .resizable]
         window.setContentSize(NSSize(width: 660, height: 700))
         window.contentMinSize = NSSize(width: 620, height: 560)

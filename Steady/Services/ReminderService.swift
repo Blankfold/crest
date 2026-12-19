@@ -4,7 +4,7 @@ import os
 import SteadyCore
 import UserNotifications
 
-/// Whether Steady may show notifications.
+/// Whether Crest may show notifications.
 enum NotificationAccess: Equatable {
     /// macOS hasn't asked yet.
     case undecided
@@ -46,7 +46,7 @@ enum ReminderAccess {
     }
 }
 
-/// Shows a reminder as a banner also while Steady is in front.
+/// Shows a reminder as a banner also while Crest is in front.
 final class ReminderPresenter: NSObject, UNUserNotificationCenterDelegate {
     func userNotificationCenter(
         _ center: UNUserNotificationCenter, willPresent notification: UNNotification
@@ -165,7 +165,7 @@ final class ReminderService {
         }
     }
 
-    /// Removes Steady's pending reminders except `keep`.
+    /// Removes Crest's pending reminders except `keep`.
     private func remove(except keep: Set<String>) async {
         let center = UNUserNotificationCenter.current()
         let stale = await center.pendingNotificationRequests().map(\.identifier)

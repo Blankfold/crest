@@ -38,8 +38,8 @@ struct ProfilePane: View {
             .background(SteadyColor.canvas)
         } else if model.dataState == .notSetUp {
             VStack(spacing: Spacing.m) {
-                Text("Steady isn't set up yet.")
-                Button("Set Up Steady…", action: setUp)
+                Text("Crest isn't set up yet.")
+                Button("Set Up Crest…", action: setUp)
                     .buttonStyle(.steadyPrimary)
             }
         } else {

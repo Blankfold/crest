@@ -1,18 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
   <title>Crest app icon</title>
-  <!-- ACCENT: the dark-appearance orange of D-41 (SteadyCore/Design/Palette.swift). -->
-  <style>.accent { fill: #FF9A2D; }</style>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#151518"/>
-      <stop offset="1" stop-color="#0B0B0D"/>
-    </linearGradient>
-  </defs>
+  <!-- Colors and geometry from the Figma file "Crest - Logo Design", frame "App icon". -->
   <!-- Blankfold icon grid, as Hush: squircle 824x824, centered, corner radius 185 -->
-  <rect x="100" y="100" width="824" height="824" rx="185" ry="185" fill="url(#bg)"/>
-  <rect x="100.5" y="100.5" width="823" height="823" rx="184.5" ry="184.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
-  <!-- Open ring: centerline radius 172, stroke 36, gap from 0 to 48 degrees -->
-  <path d="M639.82 396.91 A172 172 0 1 1 512.0 340.0" fill="none" stroke="#F2F2F0" stroke-width="36" stroke-linecap="round"/>
-  <!-- "Now": the dot in the gap -->
-  <circle class="accent" cx="581.96" cy="354.87" r="38"/>
+  <rect x="100" y="100" width="824" height="824" rx="185" ry="185" fill="#191C1B"/>
+  <!-- The folded crest, in the 512 pt coordinates of the vector master -->
+  <g transform="translate(-24.458 -24.458) scale(2.09554)">
+    <path d="M120 218L266 128C270.667 125.333 272.667 126.667 272 132L247 341C246.333 344.333 244.333 346.667 241 348L121 384C117 385.333 115 383.667 115 379V227C115 223 116.667 220 120 218Z" fill="#FAFAF8"/>
+    <path d="M290 137C290.667 132.333 292.333 132.333 295 137L397 306C399.667 310 398.667 312.667 394 314L271 348C267 349.333 265.333 347.667 266 343L290 137Z" fill="#E9B77D"/>
+  </g>
 </svg>

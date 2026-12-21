@@ -720,6 +720,9 @@ Each milestone names the model and reasoning effort to start its session with (s
 ### Rename to Crest (after M12)
 - **As built (2026-12-19):** product name Crest everywhere the user sees it (D-01): app, `Crest.app`, project and scheme, menu bar, About, onboarding, alerts, both languages, DMG name, volume and window, README, releases URL `https://github.com/blankfold/crest/releases/latest`. The "As built" notes above keep the old name, as written at the time. Verified: 361 tests in 42 suites, privacy audit, profile guard and script self-test pass; `release.sh` produces `Crest-1.0.0.dmg` and a matching `.sha256`; a Debug build of Crest under a test bundle ID read an invented Abitur data file written and first read by the pre-rename app, and left it unchanged. Not verified: the Finder window of the DMG and the renamed UI by eye; notifications, login item and an in-place replacement of an installed `Steady.app`; macOS 14 and 26. The GitHub repo is `Blankfold/crest` (renamed the same day) and stays public (owner).
 
+### New logo (after the rename)
+- **As built (2026-12-21):** the folded crest (two planes) from the owner's Figma file "Crest — Logo Design" replaces the open ring with the orange dot (M12) in `Design/AppIcon.svg`, `MenuBarIcon.svg` and `DMGBackground.svg`/`.tiff`; images regenerated with `Scripts/make-icons.sh`. Icon colors come from Figma (#191C1B, #FAFAF8, #E9B77D); the app's accent (D-41) is unchanged, and so is the menu bar behavior (icon-only state, template image). Released as 1.0.1. The website still shows the old logo.
+
 ---
 
 ## 12. Risks

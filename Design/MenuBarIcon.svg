@@ -1,5 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18">
   <title>Crest menu bar icon (template: black on transparent)</title>
-  <path d="M14.66 6.36 A6.25 6.25 0 1 1 7.38 2.96" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round"/>
-  <circle cx="11.64" cy="3.34" r="2" fill="#000"/>
+  <!-- The folded crest from the vector master, 16 pt wide, centered -->
+  <g transform="translate(-5.4914 -5.4254) scale(0.056447)" fill="#000">
+    <path d="M120 218L266 128C270.667 125.333 272.667 126.667 272 132L247 341C246.333 344.333 244.333 346.667 241 348L121 384C117 385.333 115 383.667 115 379V227C115 223 116.667 220 120 218Z"/>
+    <path d="M290 137C290.667 132.333 292.333 132.333 295 137L397 306C399.667 310 398.667 312.667 394 314L271 348C267 349.333 265.333 347.667 266 343L290 137Z"/>
+  </g>
 </svg>
